@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elcnusutats website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="crt">
+    <header>
+        <h1 id="site-header" class="hot-pink"></h1>
+    </header>
+
+    <div class="layout-grid">
+        <aside class="sidebar">
+            <fieldset>
+                <legend>my pet</legend>
+                <div class="center-text">
+                    <p id="pet-name" class="hot-pink" style="margin: 0 0 5px 0;"></p>
+                    <img id="pet-image" src="" alt="virtual pet" style="cursor: pointer;">
+                    <p id="pet-speech" class="hacker-green" style="height: 15px; margin-top: 5px; font-weight: bold;"></p>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>things</legend>
+                <ul id="nav-list"></ul>
+            </fieldset>
+
+            <fieldset>
+                <legend>status</legend>
+                <marquee id="status-text" scrollamount="4" class="cyan"></marquee>
+            </fieldset>
+            
+            <fieldset class="terminal-box">
+                <legend id="terminal-title"></legend>
+                <pre id="terminal-text" class="cyan cursor"></pre>
+            </fieldset>
+        </aside>
+
+        <main class="content">
+            <fieldset>
+                <legend id="main-title"></legend>
+                <div id="page-content"></div>
+            </fieldset>
+        </main>
+
+        <aside class="sidebar">
+            <fieldset>
+                <legend>music</legend>
+                <div id="music-title" class="center-text cyan"></div>
+                <audio id="bg-music" controls style="width: 100%; height: 30px; margin-top: 10px;"></audio>
+            </fieldset>
+
+            <fieldset>
+                <legend>visitor counter</legend>
+                <div class="center-text">
+                    <a href="https://www.hitwebcounter.com" target="_blank">
+                    <img src="https://hitwebcounter.com/counter/counter.php?page=12248552&style=0007&nbdigits=7&type=page&initCount=8008135" title="Free Counter" alt="web counter" border="0" /></a>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>blinkies</legend>
+                <div id="badges-list" class="badges-container"></div>
+            </fieldset>
+        </aside>
+    </div>
+
+    <footer>
+        <p class="center-text hot-pink">© 2026 elcnusutats, yes i am professional D:</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
